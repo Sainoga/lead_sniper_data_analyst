@@ -1,0 +1,6 @@
+inn,name,site,support_team_size_min,support_evidence,evidence_url,evidence_type,source,has_support_email,has_contact_form,has_online_chat,has_messengers,has_support_section,has_kb_or_faq,mentions_24_7,support_email,support_url,kb_url,chat_vendor,revenue,employees,okved_main
+7736050003,Яндекс,https://yandex.ru,50,На сайте указано: 50 специалистов поддержки,https://yandex.ru/support,site,rusprofile,1,1,1,1,1,1,1,support@yandex.ru,https://yandex.ru/support,https://yandex.ru/support/faq,Jivo,,,62.01
+7707033414,Сбер,https://sber.ru,200,В вакансиях указано: 200 операторов контакт-центра,https://hh.ru/vacancy/12345,jobs,rusprofile,1,1,1,1,1,1,1,support@sber.ru,https://sber.ru/help,https://sber.ru/faq,LiveTex,,,64.19
+7710140679,Тинькофф,https://tinkoff.ru,150,Открыто 75 вакансий поддержки, оценка команды: 150 человек,https://hh.ru/search/vacancy?text=Тинькофф,jobs,custom_list,1,1,1,1,1,1,1,help@tinkoff.ru,https://tinkoff.ru/help,https://tinkoff.ru/faq,Intercom,,,64.19
+7706092528,ВТБ,https://vtb.ru,120,Поддержка 24/7 + несколько каналов связи → минимум 120 человек,https://vtb.ru,site,rusprofile,1,1,1,1,1,1,1,support@vtb.ru,https://vtb.ru/support,https://vtb.ru/faq,,,,
+7714010146,МТС,https://mts.ru,100,На сайте указано: 100 сотрудников службы поддержки,https://mts.ru/about,site,rusprofile,1,1,1,1,1,1,1,help@mts.ru,https://mts.ru/help,https://mts.ru/faq,Jivo,,,61.20

@@ -1,0 +1,26 @@
+{
+  "sources": {
+    "rusprofile": {
+      "url": "https://www.rusprofile.ru",
+      "categories": ["63", "62", "61", "58", "47"],
+      "limit": 1000
+    },
+    "hh": {
+      "url": "https://api.hh.ru/vacancies",
+      "search_text": "поддержка специалист оператор helpdesk",
+      "per_page": 100
+    }
+  },
+  "keywords": {
+    "support_emails": ["support@", "help@", "info@", "contact@"],
+    "support_sections": ["support", "help", "contact", "service", "помощь", "поддержка", "контакты"],
+    "faq_keywords": ["faq", "вопросы", "инструкции", "база знаний", "knowledge base"],
+    "hours_24_7": ["24/7", "круглосуточно", "24 часа", "24часа", "non-stop"],
+    "team_size_patterns": ["специалистов", "человек", "операторов", "сотрудников", "команда"]
+  },
+  "rules": {
+    "min_support_size": 10,
+    "level_b_multiplier": 2,
+    "min_vacancies_for_estimation": 3
+  }
+}
